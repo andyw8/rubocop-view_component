@@ -42,9 +42,9 @@ GEM
       temple (>= 0.8.2)
       thor
       tilt
-    herb (0.11.3)
-    herb (0.11.3-arm64-darwin)
-    herb (0.11.3-x86_64-linux-gnu)
+    herb (0.12.0)
+    herb (0.12.0-arm64-darwin)
+    herb (0.12.0-x86_64-linux-gnu)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
     io-console (0.9.5)
